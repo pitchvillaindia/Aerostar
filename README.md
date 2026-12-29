@@ -3,18 +3,29 @@
 Static pages. There is nothing to install or build.
 
 ```
-index.html          landing page (must stay outside the folders)
-pages/              all other web pages
-  universities.html   For universities
-  nep-2020.html       NEP 2020
-  articles.html       articles page, with article-*.html for each article
-  blog.html           blog page, with blog-*.html for each post
+index.html          home page (must stay outside the folders)
+pages/              the other 70 web pages
+  courses, aviation, career-skills           course lists
+  cabin-crew, ai-for-all, digital-marketing… one page for each of the 9 courses
+  ai-series, ai-for-…, ai-in-your-language   AI Series and its 12 plans
+  career-paths, …-path                       career paths
+  join, login, enrol, my-learning, lesson, assessment, certificate
+  about, placement, contact, universities, nep-2020
+  articles and article-…, blog and blog-…
 images/             all photos
 styles.css          shared design
-universities.css, nep.css, articles.css, blog.css   design for those pages
-script.js, blog.js  menu, banners, filters, questions and forms
+universities.css, home.css, nep.css, articles.css, blog.css, pages.css   design for those pages
+home.js             home page offers, filters and job goals
+script.js           menu, banners, questions
+pages.js            course filters, sign up, log in, enrol, lesson, assessment, certificate, contact
+blog.js             blog topics and search
 manrope.woff2       font
 ```
+
+## Before launch
+
+These parts are a preview and send nothing yet: join, log in, enrol and payment, lessons, assessment, certificate check, contact and meeting forms.
+Connect them to your own server in `pages.js` and `script.js`. Course fees are shown as ₹X,XXX: set them in `FEES` in `pages.js` and in each course page.
 
 ## Put it online with GitHub Pages
 
@@ -23,7 +34,3 @@ manrope.woff2       font
 3. Choose **Commit changes**.
 4. Open **Settings > Pages**. Set Source to **Deploy from a branch**, the branch to **main** and the folder to **/ (root)**, then save.
 5. After a minute or two the site is live at `https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/`.
-
-## Links to other pages
-
-Course, login and other links open the Aerostar Edge pages at `https://pitchvillaindia.github.io/Aerostar-Test/`. That site must stay online for them to work.

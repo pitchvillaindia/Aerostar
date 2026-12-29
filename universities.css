@@ -46,6 +46,8 @@
 /* Steps */
 .steps h2{margin-bottom:48px}.steps .journey::before{background:#CFDBF7}.steps .journey .no{box-shadow:0 0 0 10px var(--light)}.steps .journey p{margin-bottom:0;color:#56617A}
 
+.q button:disabled{color:inherit!important;cursor:default;opacity:1}
+
 /* Meeting form */
 .meet{background:var(--blue);color:#fff}
 .meet .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,480px);gap:72px;align-items:start}
